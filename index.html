@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mouhammad Said — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== MENU ===== -->
+  <header class="nav">
+    <span class="logo">MS.</span>
+    <nav>
+      <a href="#about">À propos</a>
+      <a href="#projets">Projets</a>
+      <a href="#contact" class="btn-nav">Contact</a>
+    </nav>
+  </header>
+
+  <!-- ===== ACCUEIL (HERO) ===== -->
+  <section class="hero">
+    <div class="hero-text reveal">
+      <h1>MOUHAMMAD<br>SAID</h1>
+      <ul class="tags">
+        <li>📍 Mayotte · La Réunion</li>
+        <li>🎓 BUT Réseaux &amp; Télécommunications</li>
+        <li>🔧 Réseaux · Programmation C · Électronique auto</li>
+      </ul>
+      <a href="#projets" class="btn">Voir mes projets ↓</a>
+    </div>
+
+    <!-- Les deux photos : la vraie + la version stylisée révélée par la souris -->
+    <div class="hero-photo" id="heroPhoto">
+      <img src="images/photo.png" alt="Photo de Mouhammad Said" id="photoNormale">
+      <canvas id="revealCanvas"></canvas>
+      <p class="hint">Passe la souris sur la photo ✦</p>
+    </div>
+  </section>
+
+  <!-- ===== À PROPOS ===== -->
+  <section class="about" id="about">
+    <h2 class="reveal">ABOUT</h2>
+    <div class="about-grid reveal">
+      <p>
+        Étudiant en BUT Réseaux &amp; Télécommunications, je m'intéresse aux réseaux,
+        à la programmation et aux systèmes électroniques embarqués.
+        J'aime comprendre comment les choses fonctionnent — d'un réseau informatique
+        jusqu'au calculateur d'une voiture.
+      </p>
+      <dl>
+        <dt>Formation</dt><dd>BUT R&amp;T — 1re année</dd>
+        <dt>Langages</dt><dd>C, HTML/CSS, JavaScript</dd>
+        <dt>Domaines</dt><dd>Réseaux, diagnostic auto, ECU</dd>
+      </dl>
+    </div>
+  </section>
+
+  <!-- ===== PROJETS ===== -->
+  <section class="projets" id="projets">
+    <h2 class="reveal">PROJETS</h2>
+    <div class="cards">
+      <article class="card reveal">
+        <div class="card-img" style="--c1:#1e3a8a;--c2:#38bdf8">⚓</div>
+        <h3>Bataille navale en C</h3>
+        <p>Projet SAÉ 1.05 en binôme : jeu complet en console, grille, tirs et IA.</p>
+        <a href="#" class="btn small">Voir le code →</a>
+      </article>
+      <article class="card reveal">
+        <div class="card-img" style="--c1:#065f46;--c2:#34d399">🌐</div>
+        <h3>TP Réseaux</h3>
+        <p>Configuration de réseaux, VLAN, adressage IP et routage.</p>
+        <a href="#" class="btn small">Voir →</a>
+      </article>
+      <article class="card reveal">
+        <div class="card-img" style="--c1:#7c2d12;--c2:#fb923c">🚗</div>
+        <h3>Diagnostic &amp; ECU</h3>
+        <p>Diagnostic électronique automobile et reprogrammation de calculateurs.</p>
+        <a href="#" class="btn small">Voir →</a>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <footer class="contact" id="contact">
+    <h2>CONTACT</h2>
+    <a href="mailto:m.said@rt-iut.re">m.said@rt-iut.re</a>
+    <p>© 2026 Mouhammad Said</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
